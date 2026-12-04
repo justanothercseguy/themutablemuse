@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+data/
+storage/uploads/
+storage/private/
+*.db
+*.db-wal
+*.db-shm
+tsconfig.tsbuildinfo
