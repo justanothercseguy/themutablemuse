@@ -166,11 +166,13 @@ export function ProductDetailClient({
             <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-roseDust/50">
               <div>
                 <span className="font-display text-3xl font-bold text-rustRed">
-                  ₹{selectedVariant?.price_inr ?? product.base_price_inr}
+                  {(selectedVariant?.price_inr ?? product.base_price_inr) === 0
+                    ? "Free"
+                    : `₹${selectedVariant?.price_inr ?? product.base_price_inr}`}
                 </span>
                 {isPhysical && product.id !== "prod-loyalty-card" && (
                   <span className="ml-2 text-xs font-semibold text-rustRed">
-                    + Shipping Charges
+                    + Up to ₹69 Shipping
                   </span>
                 )}
               </div>
@@ -228,7 +230,7 @@ export function ProductDetailClient({
                       </div>
                       <div className="text-right shrink-0">
                         <span className="font-display text-lg font-bold text-rustRed">
-                          ₹{v.price_inr}
+                          {v.price_inr === 0 ? "Free" : `₹${v.price_inr}`}
                         </span>
                         {vSoldOut && (
                           <span className="block text-[10px] font-label uppercase text-rustRed font-bold">

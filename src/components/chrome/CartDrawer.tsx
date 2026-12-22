@@ -113,7 +113,9 @@ export function CartDrawer() {
                               </Link>
                               <p className="text-xs text-inkPlum/70">{item.variant_name}</p>
                               <div className="mt-2 flex items-center justify-between">
-                                <span className="font-semibold text-rustRed">₹{item.unit_price_inr}</span>
+                                <span className="font-semibold text-rustRed">
+                                  {item.unit_price_inr === 0 ? "Free" : `₹${item.unit_price_inr}`}
+                                </span>
                                 <span className="font-label text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-candyPink text-rustRed">
                                   Qty 1 (Digital)
                                 </span>

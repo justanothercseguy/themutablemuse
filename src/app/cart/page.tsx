@@ -102,7 +102,9 @@ export default function CartPage() {
                       </span>
                     </div>
                     <div className="text-right space-y-2">
-                      <p className="font-display text-lg font-bold text-rustRed">₹{item.unit_price_inr}</p>
+                      <p className="font-display text-lg font-bold text-rustRed">
+                        {item.unit_price_inr === 0 ? "Free" : `₹${item.unit_price_inr}`}
+                      </p>
                       <button
                         onClick={() => removeFromCart(item.variant_id)}
                         className="text-inkPlum/55 hover:text-rustRed"

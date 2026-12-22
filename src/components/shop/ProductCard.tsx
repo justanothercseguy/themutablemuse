@@ -145,7 +145,11 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="mt-2.5 sm:mt-4 pt-2 sm:pt-3 border-t border-creamIvory/45 flex items-center justify-between gap-1.5 sm:gap-2 px-0.5 sm:px-1 relative">
         <div>
           <span className="font-display text-sm sm:text-lg font-bold text-inkPlum">
-            {minPrice === maxPrice ? `₹${minPrice}` : `₹${minPrice}–₹${maxPrice}`}
+            {minPrice === 0 && maxPrice === 0
+              ? "Free"
+              : minPrice === maxPrice
+                ? `₹${minPrice}`
+                : `₹${minPrice}–₹${maxPrice}`}
           </span>
         </div>
 

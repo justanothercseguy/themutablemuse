@@ -194,7 +194,7 @@ export function HomeClient({
                 className="w-full h-auto block rounded-xl sm:rounded-2xl"
               />
               <span className="block text-center mt-1.5 sm:mt-2 font-label text-[8.5px] sm:text-[10px] uppercase tracking-[0.12em] sm:tracking-[0.18em] text-rustRed font-bold">
-                Vision Board • ₹239+
+                Vision Board • ₹159+
               </span>
             </Link>
 
@@ -210,7 +210,7 @@ export function HomeClient({
                 className="w-full h-auto block rounded-xl sm:rounded-2xl"
               />
               <span className="block text-center mt-1.5 sm:mt-2 font-label text-[8.5px] sm:text-[10px] uppercase tracking-[0.12em] sm:tracking-[0.18em] text-rustRed font-bold">
-                2027 Whimsy • ₹279+
+                2027 Whimsy • ₹229+
               </span>
             </Link>
           </div>
@@ -485,8 +485,7 @@ export function HomeClient({
           </div>
 
           <p className="text-xs sm:text-lg text-inkPlum bg-creamIvory/90 rounded-xl sm:rounded-2xl p-3 sm:p-4 border border-bronzeDark/60 max-w-2xl mx-auto mb-4 sm:mb-6">
-            Add our keepsake Loyalty Card for <strong>₹10 (digital)</strong> or{" "}
-            <strong>₹50 (printed)</strong> with any order! Unlock a{" "}
+            Include our keepsake <strong>Digital Loyalty Card FREE</strong> with any order! Unlock a{" "}
             <strong>freebie on Stamp 2</strong>, <strong>10% off on Stamp 3</strong>, and{" "}
             <strong>15% off on Stamp 5</strong>.
           </p>
@@ -496,7 +495,7 @@ export function HomeClient({
             className="foil-border-btn px-5 sm:px-7 py-3 sm:py-3.5 rounded-full font-label text-[10px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.22em] inline-flex items-center gap-2"
           >
             <Gift className="w-4 h-4" />
-            Add Loyalty Card (₹10–₹50)
+            Claim Free Loyalty Card
           </Link>
         </div>
       </section>

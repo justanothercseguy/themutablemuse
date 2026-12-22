@@ -12,7 +12,7 @@ const FAQS = [
   },
   {
     q: "How does the 5-Stamp Muse Loyalty Card work?",
-    a: "Every order can include our candy-striped loyalty card for ₹10 with digital orders or ₹50 with printed orders. Stamp 2 unlocks a freebie, Stamp 3 gives 10% off, and Stamp 5 unlocks 15% off!",
+    a: "Every order can include our candy-striped digital loyalty card completely FREE! Stamp 2 unlocks a freebie, Stamp 3 gives 10% off, and Stamp 5 unlocks 15% off!",
   },
   {
     q: "How do Custom Commissions work?",
